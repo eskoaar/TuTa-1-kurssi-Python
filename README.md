@@ -15,3 +15,7 @@ tehtävät tehty
 ## Moduuli 5
 
 tehtävät tehty
+
+## Kertaustehtävät 2
+
+tehtävät tehty
